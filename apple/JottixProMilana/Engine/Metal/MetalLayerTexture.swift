@@ -136,11 +136,10 @@ final class MetalLayerTexture {
     }
 
     func toCGImage() -> CGImage? {
-        var bytes = readAllRGBA()
+        let bytes = readAllRGBA()
         let colorSpace = CGColorSpaceCreateDeviceRGB()
         let bitmapInfo = CGImageAlphaInfo.premultipliedLast.rawValue | CGBitmapInfo.byteOrder32Big.rawValue
         guard let provider = CGDataProvider(data: Data(bytes) as CFData) else {
-            _ = bytes.count
             return nil
         }
         return CGImage(
