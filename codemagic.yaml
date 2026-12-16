@@ -1,0 +1,58 @@
+workflows:
+  ios-ipa-workflow:
+    name: Jottix pro Milana (.ipa)
+    instance_type: mac_mini_m2
+    max_build_duration: 30
+    environment:
+      xcode: latest
+    scripts:
+      - name: Show Xcode version
+        script: xcodebuild -version
+      - name: Run unit tests (JottixDomainTests)
+        script: |
+          SIM_UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          data = json.load(sys.stdin)
+          candidates = []
+          for runtime, devs in data.get("devices", {}).items():
+              if "iOS" not in runtime:
+                  continue
+              for d in devs:
+                  if d.get("isAvailable"):
+                      candidates.append((0 if "iPad" in d.get("name", "") else 1, runtime, d["udid"], d["name"]))
+          candidates.sort(key=lambda x: (x[0], x[1]))
+          if not candidates:
+              sys.exit(1)
+          print(candidates[0][2])
+          ')
+          echo "Testing on simulator UDID: $SIM_UDID"
+          xcodebuild \
+            -project apple/JottixProMilana.xcodeproj \
+            -scheme JottixProMilana \
+            -destination "id=$SIM_UDID" \
+            CODE_SIGNING_ALLOWED=NO \
+            test
+      - name: Build Release app for iOS / iPadOS
+        script: |
+          xcodebuild \
+            -project apple/JottixProMilana.xcodeproj \
+            -scheme JottixProMilana \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
+            build
+      - name: Package JottixProMilana.ipa
+        script: |
+          rm -rf build/ipa JottixProMilana.ipa
+          mkdir -p build/ipa/Payload
+          cp -R build/DerivedData/Build/Products/Release-iphoneos/JottixProMilana.app build/ipa/Payload/
+          cd build/ipa
+          zip -r -y ../../JottixProMilana.ipa Payload
+          cd ../..
+          ls -lh JottixProMilana.ipa
+    artifacts:
+      - JottixProMilana.ipa
