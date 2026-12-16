@@ -1,0 +1,264 @@
+<resources>
+    <string name="app_name">Jottix</string>
+
+    <!-- Gallery -->
+    <string name="gallery">Gallery</string>
+    <string name="gallery_subtitle">%1$d artworks</string>
+    <string name="new_canvas_button">New Canvas</string>
+    <string name="new_canvas_title">Create New Canvas</string>
+    <string name="untitled_artwork">Untitled</string>
+    <string name="presets_label">Presets</string>
+    <string name="canvas_name_label">Title</string>
+    <string name="width_px">Width (px)</string>
+    <string name="height_px">Height (px)</string>
+    <string name="swap_dimensions">Swap width and height</string>
+    <string name="background_label">Background</string>
+    <string name="transparent">Transparent</string>
+    <string name="max_layers_estimate">Recommended max layers: %1$d</string>
+    <string name="layer_unit">layer</string>
+    <string name="layers_unit">layers</string>
+    <string name="invalid_dimensions_hint">Enter width and height between %1$d and %2$d px.</string>
+    <string name="create_canvas">Create</string>
+    <string name="empty_gallery_title">Your studio is ready</string>
+    <string name="empty_gallery_subtitle">Create a custom canvas or start immediately from a preset.</string>
+    <string name="custom_canvas">Custom Canvas</string>
+    <string name="rename_project">Rename Artwork</string>
+    <string name="delete_project_title">Delete Artwork</string>
+    <string name="delete_project_confirm">Permanently delete \"%1$s\"?</string>
+    <string name="more_options">More options</string>
+    <string name="rename">Rename</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="delete">Delete</string>
+    <string name="copy_suffix">Copy</string>
+    <string name="default_layer_name">Layer %1$d</string>
+    <string name="toggle_theme">Toggle dark/light theme</string>
+
+    <!-- Common Actions -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="done">Done</string>
+    <string name="close">Close</string>
+    <string name="export">Export</string>
+    <string name="settings">Settings</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+
+    <!-- Studio Toolbar & Tools -->
+    <string name="stylus_chip">Stylus</string>
+    <string name="finger_chip">Touch</string>
+    <string name="tool_brush">Brush</string>
+    <string name="tool_smudge">Smudge</string>
+    <string name="tool_eraser">Eraser</string>
+    <string name="tool_fill">Fill</string>
+    <string name="tool_eyedropper">Eyedropper</string>
+    <string name="tool_guides">Drawing Guides</string>
+    <string name="tool_reference">Reference Window</string>
+    <string name="flip_horizontal">Flip Horizontal</string>
+    <string name="flip_vertical">Flip Vertical</string>
+    <string name="quick_menu">QuickMenu</string>
+    <string name="layers">Layers</string>
+    <string name="pin_panel">Pin panel to side</string>
+
+    <!-- Brush Studio -->
+    <string name="brush_library">Brushes</string>
+    <string name="smudge_library">Smudge</string>
+    <string name="eraser_library">Erasers</string>
+    <string name="reset_brush">Reset brush to default</string>
+    <string name="brush_size">Size</string>
+    <string name="opacity">Opacity</string>
+    <string name="brush_flow">Flow</string>
+    <string name="brush_hardness">Hardness</string>
+    <string name="brush_spacing">Spacing</string>
+    <string name="brush_streamline">StreamLine (Stabilizer)</string>
+    <string name="brush_pressure_size">Pressure → Size</string>
+    <string name="brush_pressure_opacity">Pressure → Opacity</string>
+    <string name="brush_tilt_shading">Tilt Shading</string>
+    <string name="brush_grain">Texture Grain</string>
+
+    <!-- Color Panel & ColorDrop -->
+    <string name="color_panel_title">Color</string>
+    <string name="recent_colors">Recent</string>
+    <string name="studio_palette">Studio Palette</string>
+    <string name="color_drop_hint">Drop to fill</string>
+    <string name="color_drop_tolerance">Threshold %1$d%%</string>
+    <string name="fill_tolerance_label">Fill / ColorDrop threshold</string>
+
+    <!-- Layers Panel -->
+    <string name="add_layer">Add layer</string>
+    <string name="add_group">Add group</string>
+    <string name="default_group_name">Group %1$d</string>
+    <string name="import_photo_layer">Import photo</string>
+    <string name="clipping_mask">Clipping mask</string>
+    <string name="clip_short">Clip</string>
+    <string name="layer_mask">Layer mask</string>
+    <string name="add_mask">Add mask</string>
+    <string name="remove_mask">Remove mask</string>
+    <string name="mask_short">Mask</string>
+    <string name="editing_mask">Painting Layer Mask</string>
+    <string name="reference_layer">Reference</string>
+    <string name="merge_down">Merge down</string>
+    <string name="flatten_layers">Flatten all</string>
+    <string name="rename_layer">Rename layer</string>
+    <string name="layer_name_label">Name</string>
+    <string name="move_to_group">Move to</string>
+    <string name="remove_from_group">Remove from Group</string>
+    <string name="group_subtitle">Group</string>
+    <string name="lock_layer">Lock layer</string>
+    <string name="move_up">Move layer up</string>
+    <string name="move_down">Move layer down</string>
+    <string name="clear_layer">Clear layer</string>
+    <string name="toggle_visibility">Toggle visibility</string>
+
+    <!-- Drawing Guides, QuickShape, Reference & Zen Mode -->
+    <string name="guides_title">Drawing Guides</string>
+    <string name="guide_mode_none">Off</string>
+    <string name="guide_mode_grid">2D Grid</string>
+    <string name="guide_mode_sym_vertical">Vertical</string>
+    <string name="guide_mode_sym_horizontal">Horizontal</string>
+    <string name="guide_mode_sym_quadrant">Quadrant</string>
+    <string name="guide_mode_sym_radial">Radial</string>
+    <string name="guide_mode_persp_1pt">1-Pt Persp</string>
+    <string name="guide_mode_persp_2pt">2-Pt Persp</string>
+    <string name="guide_grid_spacing">Grid Spacing</string>
+    <string name="guide_radial_segments">Radial Segments</string>
+    <string name="guide_rotational_only">Rotational Symmetry</string>
+    <string name="guide_rotational_only_hint">Disable kaleidoscope mirroring</string>
+    <string name="guide_edit_handles">Edit Guide Handles</string>
+    <string name="guide_done_editing">Finish Editing Handles</string>
+    <string name="guide_reset">Reset</string>
+    <string name="guide_assisted_drawing">Assisted Drawing</string>
+    <string name="guide_assisted_drawing_hint">Snap strokes along Grid &amp; Perspective guides</string>
+    <string name="guide_editing_banner">Drag guide handles</string>
+    <string name="reference_window_title">Reference</string>
+    <string name="reference_tab_canvas">Canvas</string>
+    <string name="reference_tab_image">Image</string>
+    <string name="pick_reference_image">Choose image</string>
+    <string name="reference_no_preview">Live Canvas Preview</string>
+    <string name="zen_mode">Zen Mode</string>
+    <string name="exit_zen_mode">Exit Zen</string>
+    <string name="quick_shape_enabled">QuickShape</string>
+    <string name="quick_shape_hint">Hold at end of stroke to snap into a clean geometric shape</string>
+    <string name="shape_line">Line</string>
+    <string name="shape_circle">Circle</string>
+    <string name="shape_ellipse">Ellipse</string>
+    <string name="shape_rectangle">Rectangle</string>
+    <string name="shape_triangle">Triangle</string>
+
+    <!-- Export & Settings Dialogs -->
+    <string name="export_title">Export Image</string>
+    <string name="include_background">Include background</string>
+    <string name="include_background_hint">Disable for transparent PNG or WebP</string>
+    <string name="export_quality">Quality</string>
+    <string name="export_save_button">Export to Pictures</string>
+    <string name="exporting">Exporting…</string>
+    <string name="export_success">Exported to %1$s</string>
+    <string name="export_failed">Export failed</string>
+
+    <string name="studio_settings_title">Studio Settings</string>
+    <string name="input_mode_label">Drawing Input</string>
+    <string name="input_stylus_only">Stylus draws, fingers gesture</string>
+    <string name="input_stylus_and_finger">Stylus &amp; Finger draw</string>
+    <string name="theme_label">Appearance</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+    <string name="left_handed_mode">Left-handed layout</string>
+    <string name="left_handed_mode_hint">Moves brush sliders to the right edge</string>
+    <string name="stylus_hover_cursor">Stylus hover cursor</string>
+    <string name="stylus_hover_cursor_hint">Shows live brush size circle while hovering</string>
+    <string name="gesture_two_finger_undo">2-finger tap Undo / 3-finger Redo</string>
+    <string name="gesture_three_finger_redo_hint">Quick multitouch history gestures</string>
+    <string name="gesture_long_press_eyedropper">Finger long-press Eyedropper</string>
+    <string name="gesture_long_press_eyedropper_hint">Hold with a finger to sample color (stylus never triggers)</string>
+    <string name="gesture_four_finger_zen">4-finger tap Zen Mode</string>
+    <string name="gesture_four_finger_zen_hint">Hide all toolbars for distraction-free drawing</string>
+    <string name="gesture_three_finger_quickmenu">3-finger swipe QuickMenu</string>
+    <string name="gesture_three_finger_quickmenu_hint">Swipe down with 3 fingers for quick canvas actions</string>
+    <string name="canvas_actions_label">Canvas Actions</string>
+    <string name="canvas_info_label">Canvas Info</string>
+    <string name="fit_canvas">Fit Canvas to Screen</string>
+
+    <!-- Status HUD -->
+    <string name="status_saved">Project saved</string>
+    <string name="status_undo">Undo</string>
+    <string name="status_redo">Redo</string>
+    <string name="status_stylus_only_mode">Stylus-only draw (fingers control gestures)</string>
+    <string name="status_finger_and_stylus_mode">Stylus &amp; Finger drawing enabled</string>
+    <string name="status_filled">Area filled</string>
+    <string name="status_fill_locked">Active layer is locked</string>
+    <string name="status_zen_enter">Zen Mode (4-finger tap to exit)</string>
+    <string name="status_zen_exit">Zen Mode off</string>
+    <string name="status_quick_shape">QuickShape: %1$s</string>
+    <string name="status_flipped_h">Flipped horizontally</string>
+    <string name="status_flipped_v">Flipped vertically</string>
+    <string name="status_merged_down">Layer merged down</string>
+    <string name="status_flattened">All layers flattened</string>
+    <string name="status_photo_imported">Photo imported as layer</string>
+    <string name="status_photo_import_failed">Could not load image</string>
+    <string name="status_editing_mask">Painting on layer mask</string>
+    <string name="status_editing_layer">Painting on layer</string>
+    <string name="status_brush_duplicated">Brush duplicated</string>
+    <string name="status_brush_deleted">Custom brush deleted</string>
+    <string name="status_brush_reset">Brush reset to default</string>
+    <string name="status_layer_cleared">Layer cleared</string>
+    <string name="status_fit_screen">Fit to screen</string>
+
+    <!-- Phase 3+ Pro Tools: Selection, Transform, Filters, Liquify, Text, PSD & Timelapse -->
+    <string name="tool_select">Selection</string>
+    <string name="tool_transform">Transform</string>
+    <string name="tool_filters">Adjustments &amp; Filters</string>
+    <string name="tool_liquify">Liquify</string>
+    <string name="tool_text">Add Text</string>
+    <string name="apply">Apply</string>
+
+    <string name="select_lasso">Lasso</string>
+    <string name="select_rect">Rectangle</string>
+    <string name="select_ellipse">Ellipse</string>
+    <string name="select_wand">Magic Wand</string>
+    <string name="select_invert">Invert</string>
+    <string name="select_fill">Fill</string>
+    <string name="select_clear">Clear</string>
+    <string name="status_selection_active">Selection active</string>
+    <string name="status_selection_cleared">Selection cleared</string>
+    <string name="status_selection_filled">Selection filled</string>
+    <string name="status_selection_inverted">Selection inverted</string>
+
+    <string name="transform_uniform">Uniform</string>
+    <string name="transform_free">Freeform</string>
+    <string name="transform_distort">Distort</string>
+    <string name="transform_rotate_90">Rotate 90°</string>
+    <string name="transform_reset">Reset</string>
+    <string name="status_transform_applied">Transform applied</string>
+
+    <string name="filters_title">Adjustments &amp; Filters</string>
+    <string name="filter_tab_hsb">HSB</string>
+    <string name="filter_tab_blur">Blur / Sharpen</string>
+    <string name="filter_tab_curves">Curves</string>
+    <string name="filter_tab_liquify">Liquify</string>
+    <string name="status_filter_applied">Adjustment applied</string>
+    <string name="status_liquify_applied">Liquify applied</string>
+
+    <string name="text_tool_title">Add Text</string>
+    <string name="text_placeholder">Type your text…</string>
+    <string name="status_text_added">Text layer added</string>
+    <string name="status_text_tap_hint">Tap canvas to place text</string>
+
+    <string name="import_psd">Import PSD</string>
+    <string name="importing_psd">Importing PSD…</string>
+    <string name="psd_import_success">Imported PSD: %1$s</string>
+    <string name="psd_import_failed">Could not import PSD file</string>
+    <string name="export_psd_hint">Saves all layers &amp; blend modes as Adobe Photoshop .psd</string>
+    <string name="export_psd_button">Save .psd File</string>
+
+    <string name="timelapse_section">Timelapse Recording</string>
+    <string name="timelapse_enabled">Record timelapse</string>
+    <string name="timelapse_enabled_hint">Automatically captures a frame after each edit</string>
+    <string name="timelapse_frames_count">%1$d recorded frames</string>
+    <string name="timelapse_export_mp4">Export Timelapse MP4</string>
+    <string name="timelapse_exporting">Encoding MP4… %1$d%%</string>
+    <string name="timelapse_export_success">Timelapse saved to %1$s</string>
+    <string name="timelapse_export_failed">Timelapse export failed</string>
+    <string name="timelapse_no_frames">No timelapse frames recorded yet</string>
+    <string name="timelapse_clear">Clear Recording</string>
+    <string name="status_timelapse_cleared">Timelapse recording cleared</string>
+</resources>

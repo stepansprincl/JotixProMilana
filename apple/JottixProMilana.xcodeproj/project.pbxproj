@@ -1,0 +1,611 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6171845D272ED25DFFE76DE7 /* JottixProMilanaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81424D6570FB3A5F8842844E /* JottixProMilanaApp.swift */; };
+		8C735001841E131D4FD9A220 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB14BF5B73CDDACA881072C4 /* Localization.swift */; };
+		200044ECACCCEE7FA219A2CC /* BrushRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC75B8CF56FBF6EF3BA340C7 /* BrushRepository.swift */; };
+		2A8AA337B4AF337CAC2C5E25 /* ProjectRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5FC96D5DEB6C3008D44D15 /* ProjectRepository.swift */; };
+		B5F411AB1209557340218148 /* PsdCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4B2BEB56C0DDD6A5ABFF2C /* PsdCodec.swift */; };
+		68936C21FD075F9DB6A87EB8 /* SettingsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A828A269C93557D120919F /* SettingsRepository.swift */; };
+		810B4F01BE08D74B3EE9E341 /* TimelapseRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFD296980746EE735E774D6B /* TimelapseRecorder.swift */; };
+		D099CCC027AE735B217D595A /* DrawingGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 889F614AA81721EBF268BC0D /* DrawingGuide.swift */; };
+		C36E06D97BF1501912893737 /* QuickShapeRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EF4F5FF14A23C4179069236 /* QuickShapeRecognizer.swift */; };
+		CE4391A38330951ED8863B68 /* SymmetryTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E40B217F8DF5422B05A31D0 /* SymmetryTransform.swift */; };
+		29A94FB3B5CA364203479115 /* BlendMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7CC8AA13654D61B8DF3FC05 /* BlendMode.swift */; };
+		4D9490964C905E68986571FE /* BrushConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23CE67FD1C8B6A6786574D2F /* BrushConfig.swift */; };
+		9A16537109107B4778F5C47C /* CanvasPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85B8C960ACDA27E0CDAEB3DE /* CanvasPreset.swift */; };
+		2B839F939B8F2BFD71352E7A /* FiltersModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A602FB20546F86D251BB190 /* FiltersModel.swift */; };
+		6A7A019F3B119FD67BD0A846 /* LayerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C7BD1D7EA773D1350B7C111 /* LayerModel.swift */; };
+		379F42FA106CA6FAEAFE6036 /* PressureCurve.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA9C9987F622A5072877002E /* PressureCurve.swift */; };
+		047A47E7FF8471556641B0FD /* ProjectMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05F07834FDC7E37780735BCB /* ProjectMetadata.swift */; };
+		7BB660BC36A86C3ADBBF866B /* StudioSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F451BE1FB489AEAF313C622 /* StudioSettings.swift */; };
+		E6660D5650C50AA0D98BC15D /* SelectionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FC24C0FE68ACC76420191FD /* SelectionEngine.swift */; };
+		F840A864786772E37DD78D71 /* SelectionModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = A72345D264B52A969A11B1C3 /* SelectionModels.swift */; };
+		28759F5B00B4CD3A7FF27BE3 /* StrokePoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B8F057325F24BF83321AED0 /* StrokePoint.swift */; };
+		A4220E109ABDE7AE0303F97F /* StrokeSmoother.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BC14D4BA1935401490DF0FA /* StrokeSmoother.swift */; };
+		84AAA2F48404C2A99864D47B /* TextLayerConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A28AF3DEEE48BCF6D38AE5 /* TextLayerConfig.swift */; };
+		17B364216BD2F6517C6EBEB9 /* LayerTransformState.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB99ADF32F76C2B765D149D8 /* LayerTransformState.swift */; };
+		41BF2506AA64F1DC5A06F422 /* FloodFillEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D399B6912A4701371310FABF /* FloodFillEngine.swift */; };
+		E8AB5352BCDE5CDA48A99C82 /* CanvasInputView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3944CE507D7307DC972A261 /* CanvasInputView.swift */; };
+		E6EA426345647236339EAF53 /* CanvasTransform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8209E3A15AB0743DDCF866DB /* CanvasTransform.swift */; };
+		E6496512BD6B47D0E50D7DB5 /* JottixMetalRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32E22BBDB082F1BAF3617380 /* JottixMetalRenderer.swift */; };
+		AE3EFDABE475A999B8C507D3 /* JottixShaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = CC28FF89CB06CE3C89B81990 /* JottixShaders.metal */; };
+		6AAD65C2E8DB2969C6FA4EA5 /* MetalLayerTexture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6171C548464BD59D21BE167A /* MetalLayerTexture.swift */; };
+		A09ACA52A75507E865B025C4 /* UndoHistoryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ADA8103A98FCBA14F77C955 /* UndoHistoryManager.swift */; };
+		437E88E8EA64923742E482C7 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDD48AF60EECCFDE21CE5E01 /* GalleryView.swift */; };
+		218B6A0F7841D875E3407E45 /* NewCanvasSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5F38177829FF1063648929F /* NewCanvasSheet.swift */; };
+		4F542D2C54F686C8E00C0076 /* BrushPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCA5D82BCE5EE9278718243F /* BrushPopoverView.swift */; };
+		C59DCE24E79EE53CCB74D59D /* ColorPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99F5B413EA7145802FD7A335 /* ColorPanelView.swift */; };
+		1A693E19C1CB4A5CF5065AE9 /* DrawingGuidesOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B272A4383EDAA16C480BF89 /* DrawingGuidesOverlayView.swift */; };
+		FDEEDB53485E778F9B67E695 /* EyedropperLoupeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AC9036DA37703E1F0BF47 /* EyedropperLoupeView.swift */; };
+		8D32A74AB10DCF2EBB92DFDA /* FiltersSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C63EF032521AC9C82A9239B /* FiltersSheetView.swift */; };
+		17B38D9A2C09C782B51FAA70 /* GuideSettingsPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1FB70602F03D82CDC37FD50 /* GuideSettingsPopoverView.swift */; };
+		877E67DD078C1ADA79968508 /* LayersPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACB696F2AAC0397547911C74 /* LayersPanelView.swift */; };
+		A66F374B476EF9480C89CF88 /* QuickMenuOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50FE403D3A9CF79A5DA75ABD /* QuickMenuOverlayView.swift */; };
+		DE1D93AD5C1E9FEBDF6CCB5A /* ReferenceWindowOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 992A0082FEBEA24D190AA9B1 /* ReferenceWindowOverlayView.swift */; };
+		4A282EC89CA53CE648B1EE46 /* SelectionOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73D5C099825CC12F34C8EAE3 /* SelectionOverlayView.swift */; };
+		A69E9E5797517F6A6BAFA712 /* SideSlidersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02DF3C1338B5156986595BA3 /* SideSlidersView.swift */; };
+		D3B82F1F2CABDBA127B7FB70 /* StudioDialogsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69FC3D89BF4E9F14448342E0 /* StudioDialogsView.swift */; };
+		288F452135C1876C94080EA3 /* StudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F575AB220AC1C1DD5700FEC /* StudioView.swift */; };
+		405A773A5964DB3C2F1C7048 /* StudioViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC61C01207F41E094CF07053 /* StudioViewModel.swift */; };
+		6C87187E35142BEDCC42E807 /* TextToolSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F5B234095057F5BCF27CF7 /* TextToolSheetView.swift */; };
+		05B4365F20EBBC05C3A60C7C /* TopToolbarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44125F6EA6222BFF925B4B19 /* TopToolbarView.swift */; };
+		68DA918184E4F83202EF0DC4 /* TransformOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069CDE67A7E33C056C734385 /* TransformOverlayView.swift */; };
+		D971944BEBA50E18D19AA0D5 /* JottixLogoMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ECD55EDC1E73AE667ADB382 /* JottixLogoMark.swift */; };
+		921F3929BF4EB6CA9C94CC06 /* JottixTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9FF550051D864DD107D3B90 /* JottixTheme.swift */; };
+		3A1EC7F3D7F49D288A8C9442 /* JottixDomainTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2546A7DA2B51E0436E27E38A /* JottixDomainTests.swift */; };
+		E7149D647C3E0CF9318912B0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7FDA105DD4B179C00C8232BF /* Assets.xcassets */; };
+		24357360E4232F388A89A0DE /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 8FF6C60248FD747E02D817A3 /* Localizable.strings */; };
+		997F7AB2F84E55AB8F23CC99 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7BFEF747DE0A437732D01FE0 /* InfoPlist.strings */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6FB19D1660EECB179DB7215A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46B945639415DAB23EDD2347 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D1552823774811104216F2C3;
+			remoteInfo = JottixProMilana;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		81424D6570FB3A5F8842844E /* JottixProMilanaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "JottixProMilanaApp.swift"; path = "JottixProMilana/App/JottixProMilanaApp.swift"; sourceTree = SOURCE_ROOT; };
+		CB14BF5B73CDDACA881072C4 /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Localization.swift"; path = "JottixProMilana/App/Localization.swift"; sourceTree = SOURCE_ROOT; };
+		FC75B8CF56FBF6EF3BA340C7 /* BrushRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BrushRepository.swift"; path = "JottixProMilana/Data/BrushRepository.swift"; sourceTree = SOURCE_ROOT; };
+		8E5FC96D5DEB6C3008D44D15 /* ProjectRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ProjectRepository.swift"; path = "JottixProMilana/Data/ProjectRepository.swift"; sourceTree = SOURCE_ROOT; };
+		8B4B2BEB56C0DDD6A5ABFF2C /* PsdCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PsdCodec.swift"; path = "JottixProMilana/Data/PsdCodec.swift"; sourceTree = SOURCE_ROOT; };
+		F2A828A269C93557D120919F /* SettingsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsRepository.swift"; path = "JottixProMilana/Data/SettingsRepository.swift"; sourceTree = SOURCE_ROOT; };
+		EFD296980746EE735E774D6B /* TimelapseRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TimelapseRecorder.swift"; path = "JottixProMilana/Data/TimelapseRecorder.swift"; sourceTree = SOURCE_ROOT; };
+		889F614AA81721EBF268BC0D /* DrawingGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DrawingGuide.swift"; path = "JottixProMilana/Domain/Guides/DrawingGuide.swift"; sourceTree = SOURCE_ROOT; };
+		7EF4F5FF14A23C4179069236 /* QuickShapeRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuickShapeRecognizer.swift"; path = "JottixProMilana/Domain/Guides/QuickShapeRecognizer.swift"; sourceTree = SOURCE_ROOT; };
+		1E40B217F8DF5422B05A31D0 /* SymmetryTransform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SymmetryTransform.swift"; path = "JottixProMilana/Domain/Guides/SymmetryTransform.swift"; sourceTree = SOURCE_ROOT; };
+		E7CC8AA13654D61B8DF3FC05 /* BlendMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BlendMode.swift"; path = "JottixProMilana/Domain/Models/BlendMode.swift"; sourceTree = SOURCE_ROOT; };
+		23CE67FD1C8B6A6786574D2F /* BrushConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BrushConfig.swift"; path = "JottixProMilana/Domain/Models/BrushConfig.swift"; sourceTree = SOURCE_ROOT; };
+		85B8C960ACDA27E0CDAEB3DE /* CanvasPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CanvasPreset.swift"; path = "JottixProMilana/Domain/Models/CanvasPreset.swift"; sourceTree = SOURCE_ROOT; };
+		3A602FB20546F86D251BB190 /* FiltersModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FiltersModel.swift"; path = "JottixProMilana/Domain/Models/FiltersModel.swift"; sourceTree = SOURCE_ROOT; };
+		4C7BD1D7EA773D1350B7C111 /* LayerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LayerModel.swift"; path = "JottixProMilana/Domain/Models/LayerModel.swift"; sourceTree = SOURCE_ROOT; };
+		EA9C9987F622A5072877002E /* PressureCurve.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PressureCurve.swift"; path = "JottixProMilana/Domain/Models/PressureCurve.swift"; sourceTree = SOURCE_ROOT; };
+		05F07834FDC7E37780735BCB /* ProjectMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ProjectMetadata.swift"; path = "JottixProMilana/Domain/Models/ProjectMetadata.swift"; sourceTree = SOURCE_ROOT; };
+		6F451BE1FB489AEAF313C622 /* StudioSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StudioSettings.swift"; path = "JottixProMilana/Domain/Models/StudioSettings.swift"; sourceTree = SOURCE_ROOT; };
+		0FC24C0FE68ACC76420191FD /* SelectionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SelectionEngine.swift"; path = "JottixProMilana/Domain/Selection/SelectionEngine.swift"; sourceTree = SOURCE_ROOT; };
+		A72345D264B52A969A11B1C3 /* SelectionModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SelectionModels.swift"; path = "JottixProMilana/Domain/Selection/SelectionModels.swift"; sourceTree = SOURCE_ROOT; };
+		6B8F057325F24BF83321AED0 /* StrokePoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StrokePoint.swift"; path = "JottixProMilana/Domain/Stroke/StrokePoint.swift"; sourceTree = SOURCE_ROOT; };
+		7BC14D4BA1935401490DF0FA /* StrokeSmoother.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StrokeSmoother.swift"; path = "JottixProMilana/Domain/Stroke/StrokeSmoother.swift"; sourceTree = SOURCE_ROOT; };
+		D3A28AF3DEEE48BCF6D38AE5 /* TextLayerConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TextLayerConfig.swift"; path = "JottixProMilana/Domain/Text/TextLayerConfig.swift"; sourceTree = SOURCE_ROOT; };
+		EB99ADF32F76C2B765D149D8 /* LayerTransformState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LayerTransformState.swift"; path = "JottixProMilana/Domain/Transform/LayerTransformState.swift"; sourceTree = SOURCE_ROOT; };
+		D399B6912A4701371310FABF /* FloodFillEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FloodFillEngine.swift"; path = "JottixProMilana/Engine/Fill/FloodFillEngine.swift"; sourceTree = SOURCE_ROOT; };
+		D3944CE507D7307DC972A261 /* CanvasInputView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CanvasInputView.swift"; path = "JottixProMilana/Engine/Input/CanvasInputView.swift"; sourceTree = SOURCE_ROOT; };
+		8209E3A15AB0743DDCF866DB /* CanvasTransform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "CanvasTransform.swift"; path = "JottixProMilana/Engine/Metal/CanvasTransform.swift"; sourceTree = SOURCE_ROOT; };
+		32E22BBDB082F1BAF3617380 /* JottixMetalRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "JottixMetalRenderer.swift"; path = "JottixProMilana/Engine/Metal/JottixMetalRenderer.swift"; sourceTree = SOURCE_ROOT; };
+		CC28FF89CB06CE3C89B81990 /* JottixShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; name = "JottixShaders.metal"; path = "JottixProMilana/Engine/Metal/JottixShaders.metal"; sourceTree = SOURCE_ROOT; };
+		6171C548464BD59D21BE167A /* MetalLayerTexture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MetalLayerTexture.swift"; path = "JottixProMilana/Engine/Metal/MetalLayerTexture.swift"; sourceTree = SOURCE_ROOT; };
+		7ADA8103A98FCBA14F77C955 /* UndoHistoryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UndoHistoryManager.swift"; path = "JottixProMilana/Engine/Metal/UndoHistoryManager.swift"; sourceTree = SOURCE_ROOT; };
+		EDD48AF60EECCFDE21CE5E01 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GalleryView.swift"; path = "JottixProMilana/UI/Gallery/GalleryView.swift"; sourceTree = SOURCE_ROOT; };
+		F5F38177829FF1063648929F /* NewCanvasSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "NewCanvasSheet.swift"; path = "JottixProMilana/UI/Gallery/NewCanvasSheet.swift"; sourceTree = SOURCE_ROOT; };
+		DCA5D82BCE5EE9278718243F /* BrushPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "BrushPopoverView.swift"; path = "JottixProMilana/UI/Studio/BrushPopoverView.swift"; sourceTree = SOURCE_ROOT; };
+		99F5B413EA7145802FD7A335 /* ColorPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ColorPanelView.swift"; path = "JottixProMilana/UI/Studio/ColorPanelView.swift"; sourceTree = SOURCE_ROOT; };
+		7B272A4383EDAA16C480BF89 /* DrawingGuidesOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "DrawingGuidesOverlayView.swift"; path = "JottixProMilana/UI/Studio/DrawingGuidesOverlayView.swift"; sourceTree = SOURCE_ROOT; };
+		A52AC9036DA37703E1F0BF47 /* EyedropperLoupeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "EyedropperLoupeView.swift"; path = "JottixProMilana/UI/Studio/EyedropperLoupeView.swift"; sourceTree = SOURCE_ROOT; };
+		1C63EF032521AC9C82A9239B /* FiltersSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FiltersSheetView.swift"; path = "JottixProMilana/UI/Studio/FiltersSheetView.swift"; sourceTree = SOURCE_ROOT; };
+		A1FB70602F03D82CDC37FD50 /* GuideSettingsPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GuideSettingsPopoverView.swift"; path = "JottixProMilana/UI/Studio/GuideSettingsPopoverView.swift"; sourceTree = SOURCE_ROOT; };
+		ACB696F2AAC0397547911C74 /* LayersPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LayersPanelView.swift"; path = "JottixProMilana/UI/Studio/LayersPanelView.swift"; sourceTree = SOURCE_ROOT; };
+		50FE403D3A9CF79A5DA75ABD /* QuickMenuOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "QuickMenuOverlayView.swift"; path = "JottixProMilana/UI/Studio/QuickMenuOverlayView.swift"; sourceTree = SOURCE_ROOT; };
+		992A0082FEBEA24D190AA9B1 /* ReferenceWindowOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ReferenceWindowOverlayView.swift"; path = "JottixProMilana/UI/Studio/ReferenceWindowOverlayView.swift"; sourceTree = SOURCE_ROOT; };
+		73D5C099825CC12F34C8EAE3 /* SelectionOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SelectionOverlayView.swift"; path = "JottixProMilana/UI/Studio/SelectionOverlayView.swift"; sourceTree = SOURCE_ROOT; };
+		02DF3C1338B5156986595BA3 /* SideSlidersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SideSlidersView.swift"; path = "JottixProMilana/UI/Studio/SideSlidersView.swift"; sourceTree = SOURCE_ROOT; };
+		69FC3D89BF4E9F14448342E0 /* StudioDialogsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StudioDialogsView.swift"; path = "JottixProMilana/UI/Studio/StudioDialogsView.swift"; sourceTree = SOURCE_ROOT; };
+		1F575AB220AC1C1DD5700FEC /* StudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StudioView.swift"; path = "JottixProMilana/UI/Studio/StudioView.swift"; sourceTree = SOURCE_ROOT; };
+		FC61C01207F41E094CF07053 /* StudioViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "StudioViewModel.swift"; path = "JottixProMilana/UI/Studio/StudioViewModel.swift"; sourceTree = SOURCE_ROOT; };
+		E7F5B234095057F5BCF27CF7 /* TextToolSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TextToolSheetView.swift"; path = "JottixProMilana/UI/Studio/TextToolSheetView.swift"; sourceTree = SOURCE_ROOT; };
+		44125F6EA6222BFF925B4B19 /* TopToolbarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TopToolbarView.swift"; path = "JottixProMilana/UI/Studio/TopToolbarView.swift"; sourceTree = SOURCE_ROOT; };
+		069CDE67A7E33C056C734385 /* TransformOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "TransformOverlayView.swift"; path = "JottixProMilana/UI/Studio/TransformOverlayView.swift"; sourceTree = SOURCE_ROOT; };
+		3ECD55EDC1E73AE667ADB382 /* JottixLogoMark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "JottixLogoMark.swift"; path = "JottixProMilana/UI/Theme/JottixLogoMark.swift"; sourceTree = SOURCE_ROOT; };
+		E9FF550051D864DD107D3B90 /* JottixTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "JottixTheme.swift"; path = "JottixProMilana/UI/Theme/JottixTheme.swift"; sourceTree = SOURCE_ROOT; };
+		2546A7DA2B51E0436E27E38A /* JottixDomainTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "JottixDomainTests.swift"; path = "JottixProMilanaTests/JottixDomainTests.swift"; sourceTree = SOURCE_ROOT; };
+		5FFD6AAA578DA4EA7B8DAD85 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "JottixProMilana/App/Info.plist"; sourceTree = SOURCE_ROOT; };
+		7FDA105DD4B179C00C8232BF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "JottixProMilana/Resources/Assets.xcassets"; sourceTree = SOURCE_ROOT; };
+		D870FD07318880266C0B4DB6 /* cs */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = cs; path = "JottixProMilana/Resources/cs.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
+		8C6D8E046A7F52AF70BF3FE2 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "JottixProMilana/Resources/en.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
+		AE6352DC5A8BA27C3E2FE98F /* cs */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = cs; path = "JottixProMilana/Resources/cs.lproj/InfoPlist.strings"; sourceTree = SOURCE_ROOT; };
+		E0172FC8947669B435CBB31A /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "JottixProMilana/Resources/en.lproj/InfoPlist.strings"; sourceTree = SOURCE_ROOT; };
+		A81B9549AA6A297E778F731C /* JottixProMilana.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JottixProMilana.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D2ABB3B8E80A4DFFE511EBB /* JottixProMilanaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JottixProMilanaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4D089421BD506BFC709ABA01 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E1D3966FA60F8194F719319 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1559759B3FD99FAFE607A75A = {
+			isa = PBXGroup;
+			children = (
+				DDF2069E9EAA21C0E216322F /* JottixProMilana */,
+				4055FCC30AA5FE71FDC48C9D /* JottixProMilanaTests */,
+				1B9BF6E51C2464694C3A87D9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DDF2069E9EAA21C0E216322F /* JottixProMilana */ = {
+			isa = PBXGroup;
+			children = (
+				5FFD6AAA578DA4EA7B8DAD85 /* Info.plist */,
+				81424D6570FB3A5F8842844E /* JottixProMilanaApp.swift */,
+				CB14BF5B73CDDACA881072C4 /* Localization.swift */,
+				FC75B8CF56FBF6EF3BA340C7 /* BrushRepository.swift */,
+				8E5FC96D5DEB6C3008D44D15 /* ProjectRepository.swift */,
+				8B4B2BEB56C0DDD6A5ABFF2C /* PsdCodec.swift */,
+				F2A828A269C93557D120919F /* SettingsRepository.swift */,
+				EFD296980746EE735E774D6B /* TimelapseRecorder.swift */,
+				889F614AA81721EBF268BC0D /* DrawingGuide.swift */,
+				7EF4F5FF14A23C4179069236 /* QuickShapeRecognizer.swift */,
+				1E40B217F8DF5422B05A31D0 /* SymmetryTransform.swift */,
+				E7CC8AA13654D61B8DF3FC05 /* BlendMode.swift */,
+				23CE67FD1C8B6A6786574D2F /* BrushConfig.swift */,
+				85B8C960ACDA27E0CDAEB3DE /* CanvasPreset.swift */,
+				3A602FB20546F86D251BB190 /* FiltersModel.swift */,
+				4C7BD1D7EA773D1350B7C111 /* LayerModel.swift */,
+				EA9C9987F622A5072877002E /* PressureCurve.swift */,
+				05F07834FDC7E37780735BCB /* ProjectMetadata.swift */,
+				6F451BE1FB489AEAF313C622 /* StudioSettings.swift */,
+				0FC24C0FE68ACC76420191FD /* SelectionEngine.swift */,
+				A72345D264B52A969A11B1C3 /* SelectionModels.swift */,
+				6B8F057325F24BF83321AED0 /* StrokePoint.swift */,
+				7BC14D4BA1935401490DF0FA /* StrokeSmoother.swift */,
+				D3A28AF3DEEE48BCF6D38AE5 /* TextLayerConfig.swift */,
+				EB99ADF32F76C2B765D149D8 /* LayerTransformState.swift */,
+				D399B6912A4701371310FABF /* FloodFillEngine.swift */,
+				D3944CE507D7307DC972A261 /* CanvasInputView.swift */,
+				8209E3A15AB0743DDCF866DB /* CanvasTransform.swift */,
+				32E22BBDB082F1BAF3617380 /* JottixMetalRenderer.swift */,
+				CC28FF89CB06CE3C89B81990 /* JottixShaders.metal */,
+				6171C548464BD59D21BE167A /* MetalLayerTexture.swift */,
+				7ADA8103A98FCBA14F77C955 /* UndoHistoryManager.swift */,
+				EDD48AF60EECCFDE21CE5E01 /* GalleryView.swift */,
+				F5F38177829FF1063648929F /* NewCanvasSheet.swift */,
+				DCA5D82BCE5EE9278718243F /* BrushPopoverView.swift */,
+				99F5B413EA7145802FD7A335 /* ColorPanelView.swift */,
+				7B272A4383EDAA16C480BF89 /* DrawingGuidesOverlayView.swift */,
+				A52AC9036DA37703E1F0BF47 /* EyedropperLoupeView.swift */,
+				1C63EF032521AC9C82A9239B /* FiltersSheetView.swift */,
+				A1FB70602F03D82CDC37FD50 /* GuideSettingsPopoverView.swift */,
+				ACB696F2AAC0397547911C74 /* LayersPanelView.swift */,
+				50FE403D3A9CF79A5DA75ABD /* QuickMenuOverlayView.swift */,
+				992A0082FEBEA24D190AA9B1 /* ReferenceWindowOverlayView.swift */,
+				73D5C099825CC12F34C8EAE3 /* SelectionOverlayView.swift */,
+				02DF3C1338B5156986595BA3 /* SideSlidersView.swift */,
+				69FC3D89BF4E9F14448342E0 /* StudioDialogsView.swift */,
+				1F575AB220AC1C1DD5700FEC /* StudioView.swift */,
+				FC61C01207F41E094CF07053 /* StudioViewModel.swift */,
+				E7F5B234095057F5BCF27CF7 /* TextToolSheetView.swift */,
+				44125F6EA6222BFF925B4B19 /* TopToolbarView.swift */,
+				069CDE67A7E33C056C734385 /* TransformOverlayView.swift */,
+				3ECD55EDC1E73AE667ADB382 /* JottixLogoMark.swift */,
+				E9FF550051D864DD107D3B90 /* JottixTheme.swift */,
+				6BE33CD013DA516F98A52AA6 /* Resources */,
+			);
+			name = JottixProMilana;
+			sourceTree = "<group>";
+		};
+		6BE33CD013DA516F98A52AA6 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7FDA105DD4B179C00C8232BF /* Assets.xcassets */,
+				8FF6C60248FD747E02D817A3 /* Localizable.strings */,
+				7BFEF747DE0A437732D01FE0 /* InfoPlist.strings */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		4055FCC30AA5FE71FDC48C9D /* JottixProMilanaTests */ = {
+			isa = PBXGroup;
+			children = (
+				2546A7DA2B51E0436E27E38A /* JottixDomainTests.swift */,
+			);
+			name = JottixProMilanaTests;
+			sourceTree = "<group>";
+		};
+		1B9BF6E51C2464694C3A87D9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A81B9549AA6A297E778F731C /* JottixProMilana.app */,
+				7D2ABB3B8E80A4DFFE511EBB /* JottixProMilanaTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D1552823774811104216F2C3 /* JottixProMilana */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DA49545608A3318CC3AFF5C2 /* Build configuration list for PBXNativeTarget "JottixProMilana" */;
+			buildPhases = (
+				9487EFA778D28D0A6A9A055E /* Sources */,
+				4D089421BD506BFC709ABA01 /* Frameworks */,
+				38B1CDB8F28C8035CF076995 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JottixProMilana;
+			productName = JottixProMilana;
+			productReference = A81B9549AA6A297E778F731C /* JottixProMilana.app */;
+			productType = "com.apple.product-type.application";
+		};
+		78B648FB06F209D4A1087FD8 /* JottixProMilanaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CD12A4AEF3E4A80B610D6143 /* Build configuration list for PBXNativeTarget "JottixProMilanaTests" */;
+			buildPhases = (
+				8238B3C3163C46551374CC52 /* Sources */,
+				5E1D3966FA60F8194F719319 /* Frameworks */,
+				CD17FA03F187FC2C10452024 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				31973631006196E2BDC1F955 /* PBXTargetDependency */,
+			);
+			name = JottixProMilanaTests;
+			productName = JottixProMilanaTests;
+			productReference = 7D2ABB3B8E80A4DFFE511EBB /* JottixProMilanaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46B945639415DAB23EDD2347 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					D1552823774811104216F2C3 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					78B648FB06F209D4A1087FD8 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = D1552823774811104216F2C3;
+					};
+				};
+			};
+			buildConfigurationList = E7B1EF5B0F1BABC2A8BF4BD8 /* Build configuration list for PBXProject "JottixProMilana" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = cs;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				cs,
+				en,
+				Base,
+			);
+			mainGroup = 1559759B3FD99FAFE607A75A;
+			productRefGroup = 1B9BF6E51C2464694C3A87D9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D1552823774811104216F2C3 /* JottixProMilana */,
+				78B648FB06F209D4A1087FD8 /* JottixProMilanaTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		38B1CDB8F28C8035CF076995 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E7149D647C3E0CF9318912B0 /* Assets.xcassets in Resources */,
+				24357360E4232F388A89A0DE /* Localizable.strings in Resources */,
+				997F7AB2F84E55AB8F23CC99 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD17FA03F187FC2C10452024 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9487EFA778D28D0A6A9A055E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6171845D272ED25DFFE76DE7 /* JottixProMilanaApp.swift in Sources */,
+				8C735001841E131D4FD9A220 /* Localization.swift in Sources */,
+				200044ECACCCEE7FA219A2CC /* BrushRepository.swift in Sources */,
+				2A8AA337B4AF337CAC2C5E25 /* ProjectRepository.swift in Sources */,
+				B5F411AB1209557340218148 /* PsdCodec.swift in Sources */,
+				68936C21FD075F9DB6A87EB8 /* SettingsRepository.swift in Sources */,
+				810B4F01BE08D74B3EE9E341 /* TimelapseRecorder.swift in Sources */,
+				D099CCC027AE735B217D595A /* DrawingGuide.swift in Sources */,
+				C36E06D97BF1501912893737 /* QuickShapeRecognizer.swift in Sources */,
+				CE4391A38330951ED8863B68 /* SymmetryTransform.swift in Sources */,
+				29A94FB3B5CA364203479115 /* BlendMode.swift in Sources */,
+				4D9490964C905E68986571FE /* BrushConfig.swift in Sources */,
+				9A16537109107B4778F5C47C /* CanvasPreset.swift in Sources */,
+				2B839F939B8F2BFD71352E7A /* FiltersModel.swift in Sources */,
+				6A7A019F3B119FD67BD0A846 /* LayerModel.swift in Sources */,
+				379F42FA106CA6FAEAFE6036 /* PressureCurve.swift in Sources */,
+				047A47E7FF8471556641B0FD /* ProjectMetadata.swift in Sources */,
+				7BB660BC36A86C3ADBBF866B /* StudioSettings.swift in Sources */,
+				E6660D5650C50AA0D98BC15D /* SelectionEngine.swift in Sources */,
+				F840A864786772E37DD78D71 /* SelectionModels.swift in Sources */,
+				28759F5B00B4CD3A7FF27BE3 /* StrokePoint.swift in Sources */,
+				A4220E109ABDE7AE0303F97F /* StrokeSmoother.swift in Sources */,
+				84AAA2F48404C2A99864D47B /* TextLayerConfig.swift in Sources */,
+				17B364216BD2F6517C6EBEB9 /* LayerTransformState.swift in Sources */,
+				41BF2506AA64F1DC5A06F422 /* FloodFillEngine.swift in Sources */,
+				E8AB5352BCDE5CDA48A99C82 /* CanvasInputView.swift in Sources */,
+				E6EA426345647236339EAF53 /* CanvasTransform.swift in Sources */,
+				E6496512BD6B47D0E50D7DB5 /* JottixMetalRenderer.swift in Sources */,
+				AE3EFDABE475A999B8C507D3 /* JottixShaders.metal in Sources */,
+				6AAD65C2E8DB2969C6FA4EA5 /* MetalLayerTexture.swift in Sources */,
+				A09ACA52A75507E865B025C4 /* UndoHistoryManager.swift in Sources */,
+				437E88E8EA64923742E482C7 /* GalleryView.swift in Sources */,
+				218B6A0F7841D875E3407E45 /* NewCanvasSheet.swift in Sources */,
+				4F542D2C54F686C8E00C0076 /* BrushPopoverView.swift in Sources */,
+				C59DCE24E79EE53CCB74D59D /* ColorPanelView.swift in Sources */,
+				1A693E19C1CB4A5CF5065AE9 /* DrawingGuidesOverlayView.swift in Sources */,
+				FDEEDB53485E778F9B67E695 /* EyedropperLoupeView.swift in Sources */,
+				8D32A74AB10DCF2EBB92DFDA /* FiltersSheetView.swift in Sources */,
+				17B38D9A2C09C782B51FAA70 /* GuideSettingsPopoverView.swift in Sources */,
+				877E67DD078C1ADA79968508 /* LayersPanelView.swift in Sources */,
+				A66F374B476EF9480C89CF88 /* QuickMenuOverlayView.swift in Sources */,
+				DE1D93AD5C1E9FEBDF6CCB5A /* ReferenceWindowOverlayView.swift in Sources */,
+				4A282EC89CA53CE648B1EE46 /* SelectionOverlayView.swift in Sources */,
+				A69E9E5797517F6A6BAFA712 /* SideSlidersView.swift in Sources */,
+				D3B82F1F2CABDBA127B7FB70 /* StudioDialogsView.swift in Sources */,
+				288F452135C1876C94080EA3 /* StudioView.swift in Sources */,
+				405A773A5964DB3C2F1C7048 /* StudioViewModel.swift in Sources */,
+				6C87187E35142BEDCC42E807 /* TextToolSheetView.swift in Sources */,
+				05B4365F20EBBC05C3A60C7C /* TopToolbarView.swift in Sources */,
+				68DA918184E4F83202EF0DC4 /* TransformOverlayView.swift in Sources */,
+				D971944BEBA50E18D19AA0D5 /* JottixLogoMark.swift in Sources */,
+				921F3929BF4EB6CA9C94CC06 /* JottixTheme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8238B3C3163C46551374CC52 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A1EC7F3D7F49D288A8C9442 /* JottixDomainTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		31973631006196E2BDC1F955 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D1552823774811104216F2C3 /* JottixProMilana */;
+			targetProxy = 6FB19D1660EECB179DB7215A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		8FF6C60248FD747E02D817A3 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D870FD07318880266C0B4DB6 /* cs */,
+				8C6D8E046A7F52AF70BF3FE2 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		7BFEF747DE0A437732D01FE0 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				AE6352DC5A8BA27C3E2FE98F /* cs */,
+				E0172FC8947669B435CBB31A /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		873CCC351EFBD225E81E3B18 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A486A0BD0AEC3797A9C9E020 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		12416A44BC3CEC18E730D618 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = JottixProMilana/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jottix.milan;
+				PRODUCT_NAME = JottixProMilana;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		491173D54BEC63055A819358 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = JottixProMilana/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jottix.milan;
+				PRODUCT_NAME = JottixProMilana;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CFCC239725E7EF66D4F3066B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jottix.milan.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JottixProMilana.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JottixProMilana";
+			};
+			name = Debug;
+		};
+		C38D466F1C69822C98EE83FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jottix.milan.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JottixProMilana.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JottixProMilana";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E7B1EF5B0F1BABC2A8BF4BD8 /* Build configuration list for PBXProject "JottixProMilana" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				873CCC351EFBD225E81E3B18 /* Debug */,
+				A486A0BD0AEC3797A9C9E020 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DA49545608A3318CC3AFF5C2 /* Build configuration list for PBXNativeTarget "JottixProMilana" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				12416A44BC3CEC18E730D618 /* Debug */,
+				491173D54BEC63055A819358 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CD12A4AEF3E4A80B610D6143 /* Build configuration list for PBXNativeTarget "JottixProMilanaTests" */ = {
+			isa = XCBuildConfiguration;
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFCC239725E7EF66D4F3066B /* Debug */,
+				C38D466F1C69822C98EE83FC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46B945639415DAB23EDD2347 /* Project object */;
+}

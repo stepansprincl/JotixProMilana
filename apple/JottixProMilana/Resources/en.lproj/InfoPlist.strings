@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Jottix for Milan";
+"CFBundleName" = "Jottix for Milan";
+"NSPhotoLibraryAddUsageDescription" = "Jottix for Milan needs permission to save exported artworks and timelapse videos to your Photos library.";
+"NSPhotoLibraryUsageDescription" = "Jottix for Milan needs access to your Photos library to import images as layers or references.";

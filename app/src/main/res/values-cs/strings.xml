@@ -1,0 +1,264 @@
+<resources>
+    <string name="app_name">Jottix</string>
+
+    <!-- Galerie -->
+    <string name="gallery">Galerie</string>
+    <string name="gallery_subtitle">Počet projektů: %1$d</string>
+    <string name="new_canvas_button">Nové plátno</string>
+    <string name="new_canvas_title">Vytvořit nové plátno</string>
+    <string name="untitled_artwork">Bez názvu</string>
+    <string name="presets_label">Předvolby</string>
+    <string name="canvas_name_label">Název</string>
+    <string name="width_px">Šířka (px)</string>
+    <string name="height_px">Výška (px)</string>
+    <string name="swap_dimensions">Prohodit šířku a výšku</string>
+    <string name="background_label">Pozadí</string>
+    <string name="transparent">Průhledné</string>
+    <string name="max_layers_estimate">Doporučené maximum vrstev: %1$d</string>
+    <string name="layer_unit">vrstva</string>
+    <string name="layers_unit">vrstev</string>
+    <string name="invalid_dimensions_hint">Zadej šířku a výšku v rozsahu %1$d až %2$d px.</string>
+    <string name="create_canvas">Vytvořit</string>
+    <string name="empty_gallery_title">Tvoje studio je připravené</string>
+    <string name="empty_gallery_subtitle">Vytvoř si vlastní rozlišení plátna nebo rovnou začni z předvolby.</string>
+    <string name="custom_canvas">Vlastní plátno</string>
+    <string name="rename_project">Přejmenovat projekt</string>
+    <string name="delete_project_title">Smazat projekt</string>
+    <string name="delete_project_confirm">Opravdu trvale smazat „%1$s“?</string>
+    <string name="more_options">Další možnosti</string>
+    <string name="rename">Přejmenovat</string>
+    <string name="duplicate">Duplikovat</string>
+    <string name="delete">Smazat</string>
+    <string name="copy_suffix">Kopie</string>
+    <string name="default_layer_name">Vrstva %1$d</string>
+    <string name="toggle_theme">Přepnout tmavé/světlé téma</string>
+
+    <!-- Společné akce -->
+    <string name="save">Uložit</string>
+    <string name="cancel">Zrušit</string>
+    <string name="done">Hotovo</string>
+    <string name="close">Zavřít</string>
+    <string name="export">Export</string>
+    <string name="settings">Nastavení</string>
+    <string name="undo">Zpět</string>
+    <string name="redo">Znovu</string>
+
+    <!-- Studio horní lišta a nástroje -->
+    <string name="stylus_chip">Stylus</string>
+    <string name="finger_chip">Prst</string>
+    <string name="tool_brush">Štětec</string>
+    <string name="tool_smudge">Rozmazání</string>
+    <string name="tool_eraser">Guma</string>
+    <string name="tool_fill">Výplň</string>
+    <string name="tool_eyedropper">Kapátko</string>
+    <string name="tool_guides">Pomocné linky</string>
+    <string name="tool_reference">Referenční okno</string>
+    <string name="flip_horizontal">Překlopit vodorovně</string>
+    <string name="flip_vertical">Překlopit svisle</string>
+    <string name="quick_menu">Rychlá nabídka</string>
+    <string name="layers">Vrstvy</string>
+    <string name="pin_panel">Připnout panel na bok</string>
+
+    <!-- Štětce -->
+    <string name="brush_library">Štětce</string>
+    <string name="smudge_library">Rozmazání</string>
+    <string name="eraser_library">Gumy</string>
+    <string name="reset_brush">Obnovit výchozí nastavení štětce</string>
+    <string name="brush_size">Velikost</string>
+    <string name="opacity">Průhlednost</string>
+    <string name="brush_flow">Průtok (Flow)</string>
+    <string name="brush_hardness">Tvrdost</string>
+    <string name="brush_spacing">Rozestup (Spacing)</string>
+    <string name="brush_streamline">Stabilizátor (StreamLine)</string>
+    <string name="brush_pressure_size">Přítlak → Velikost</string>
+    <string name="brush_pressure_opacity">Přítlak → Průhlednost</string>
+    <string name="brush_tilt_shading">Stínování náklonem</string>
+    <string name="brush_grain">Textura / Zrno</string>
+
+    <!-- Panel barev a ColorDrop -->
+    <string name="color_panel_title">Barva</string>
+    <string name="recent_colors">Nedávné</string>
+    <string name="studio_palette">Paleta studia</string>
+    <string name="color_drop_hint">Pusť pro vyplnění</string>
+    <string name="color_drop_tolerance">Tolerance %1$d %%</string>
+    <string name="fill_tolerance_label">Tolerance výplně (ColorDrop)</string>
+
+    <!-- Panel vrstev -->
+    <string name="add_layer">Přidat vrstvu</string>
+    <string name="add_group">Přidat skupinu</string>
+    <string name="default_group_name">Skupina %1$d</string>
+    <string name="import_photo_layer">Importovat fotku</string>
+    <string name="clipping_mask">Ořezová maska</string>
+    <string name="clip_short">Ořez</string>
+    <string name="layer_mask">Maska vrstvy</string>
+    <string name="add_mask">Přidat masku</string>
+    <string name="remove_mask">Odstranit masku</string>
+    <string name="mask_short">Maska</string>
+    <string name="editing_mask">Kreslení do masky</string>
+    <string name="reference_layer">Reference</string>
+    <string name="merge_down">Sloučit dolů</string>
+    <string name="flatten_layers">Sloučit vše</string>
+    <string name="rename_layer">Přejmenovat vrstvu</string>
+    <string name="layer_name_label">Název</string>
+    <string name="move_to_group">Přesunout do</string>
+    <string name="remove_from_group">Vyjmout ze skupiny</string>
+    <string name="group_subtitle">Skupina</string>
+    <string name="lock_layer">Zamknout vrstvu</string>
+    <string name="move_up">Posunout vrstvu nahoru</string>
+    <string name="move_down">Posunout vrstvu dolů</string>
+    <string name="clear_layer">Vyčistit vrstvu</string>
+    <string name="toggle_visibility">Přepnout viditelnost</string>
+
+    <!-- Pomocné linky, QuickShape, Reference a Zen režim -->
+    <string name="guides_title">Pomocné linky</string>
+    <string name="guide_mode_none">Vypnuto</string>
+    <string name="guide_mode_grid">2D mřížka</string>
+    <string name="guide_mode_sym_vertical">Svislá</string>
+    <string name="guide_mode_sym_horizontal">Vodorovná</string>
+    <string name="guide_mode_sym_quadrant">Kvadrant</string>
+    <string name="guide_mode_sym_radial">Radiální</string>
+    <string name="guide_mode_persp_1pt">1-bod. persp.</string>
+    <string name="guide_mode_persp_2pt">2-bod. persp.</string>
+    <string name="guide_grid_spacing">Rozestup mřížky</string>
+    <string name="guide_radial_segments">Radiální segmenty</string>
+    <string name="guide_rotational_only">Rotační symetrie</string>
+    <string name="guide_rotational_only_hint">Vypnout kaleidoskopické zrcadlení</string>
+    <string name="guide_edit_handles">Upravit body vodítek</string>
+    <string name="guide_done_editing">Dokončit úpravu bodů</string>
+    <string name="guide_reset">Reset</string>
+    <string name="guide_assisted_drawing">Asistované kreslení</string>
+    <string name="guide_assisted_drawing_hint">Přichytit tahy k mřížce a perspektivě</string>
+    <string name="guide_editing_banner">Táhni úchyty vodítek</string>
+    <string name="reference_window_title">Reference</string>
+    <string name="reference_tab_canvas">Plátno</string>
+    <string name="reference_tab_image">Obrázek</string>
+    <string name="pick_reference_image">Vybrat obrázek</string>
+    <string name="reference_no_preview">Živý náhled plátna</string>
+    <string name="zen_mode">Zen režim</string>
+    <string name="exit_zen_mode">Ukončit Zen</string>
+    <string name="quick_shape_enabled">QuickShape (chytré tvary)</string>
+    <string name="quick_shape_hint">Podržením na konci tahu zarovná čáru, kruh, elipsu nebo mnohoúhelník</string>
+    <string name="shape_line">Přímka</string>
+    <string name="shape_circle">Kruh</string>
+    <string name="shape_ellipse">Elipsa</string>
+    <string name="shape_rectangle">Obdélník</string>
+    <string name="shape_triangle">Trojúhelník</string>
+
+    <!-- Export a nastavení -->
+    <string name="export_title">Export obrázku</string>
+    <string name="include_background">Zahrnout pozadí</string>
+    <string name="include_background_hint">Vypni pro průhledné PNG nebo WebP</string>
+    <string name="export_quality">Kvalita</string>
+    <string name="export_save_button">Exportovat do Obrázků</string>
+    <string name="exporting">Exportuji…</string>
+    <string name="export_success">Uloženo do %1$s</string>
+    <string name="export_failed">Export se nezdařil</string>
+
+    <string name="studio_settings_title">Nastavení studia</string>
+    <string name="input_mode_label">Režim kreslení</string>
+    <string name="input_stylus_only">Stylus kreslí, prsty gesta</string>
+    <string name="input_stylus_and_finger">Kreslení stylusem i prstem</string>
+    <string name="theme_label">Vzhled</string>
+    <string name="theme_dark">Tmavý</string>
+    <string name="theme_light">Světlý</string>
+    <string name="theme_system">Systém</string>
+    <string name="left_handed_mode">Režim pro leváky</string>
+    <string name="left_handed_mode_hint">Přesune slidery štětce na pravý okraj</string>
+    <string name="stylus_hover_cursor">Kurzor při přiblížení stylusu</string>
+    <string name="stylus_hover_cursor_hint">Zobrazí kroužek velikosti štětce nad plátnem</string>
+    <string name="gesture_two_finger_undo">2 prsty Zpět / 3 prsty Znovu</string>
+    <string name="gesture_three_finger_redo_hint">Rychlá multitouch gesta pro historii</string>
+    <string name="gesture_long_press_eyedropper">Dlouhý stisk prstem pro kapátko</string>
+    <string name="gesture_long_press_eyedropper_hint">Podržením prstem nabereš barvu (stylus nikdy nespustí)</string>
+    <string name="gesture_four_finger_zen">4 prsty Zen režim</string>
+    <string name="gesture_four_finger_zen_hint">Skryje všechny lišty pro nerušené kreslení</string>
+    <string name="gesture_three_finger_quickmenu">3 prsty dolů Rychlá nabídka</string>
+    <string name="gesture_three_finger_quickmenu_hint">Tažením 3 prsty dolů otevřeš rychlé akce</string>
+    <string name="canvas_actions_label">Akce plátna</string>
+    <string name="canvas_info_label">Informace o plátně</string>
+    <string name="fit_canvas">Přizpůsobit plátno obrazovce</string>
+
+    <!-- Stavová hlášení -->
+    <string name="status_saved">Projekt uložen</string>
+    <string name="status_undo">Zpět</string>
+    <string name="status_redo">Znovu</string>
+    <string name="status_stylus_only_mode">Kreslí pouze stylus (prsty ovládají gesta)</string>
+    <string name="status_finger_and_stylus_mode">Povoleno kreslení stylusem i prstem</string>
+    <string name="status_filled">Oblast vyplněna</string>
+    <string name="status_fill_locked">Aktivní vrstva je zamčená</string>
+    <string name="status_zen_enter">Zen režim (4 prsty pro návrat)</string>
+    <string name="status_zen_exit">Zen režim vypnut</string>
+    <string name="status_quick_shape">QuickShape: %1$s</string>
+    <string name="status_flipped_h">Překlopeno vodorovně</string>
+    <string name="status_flipped_v">Překlopeno svisle</string>
+    <string name="status_merged_down">Vrstva sloučena dolů</string>
+    <string name="status_flattened">Všechny vrstvy sloučeny</string>
+    <string name="status_photo_imported">Fotka vložena jako vrstva</string>
+    <string name="status_photo_import_failed">Obrázek se nepodařilo načíst</string>
+    <string name="status_editing_mask">Kreslení do masky vrstvy</string>
+    <string name="status_editing_layer">Kreslení do vrstvy</string>
+    <string name="status_brush_duplicated">Štětec duplikován</string>
+    <string name="status_brush_deleted">Vlastní štětec smazán</string>
+    <string name="status_brush_reset">Štětec obnoven na výchozí</string>
+    <string name="status_layer_cleared">Vrstva vyčištěna</string>
+    <string name="status_fit_screen">Přizpůsobeno obrazovce</string>
+
+    <!-- Fáze 3+ Pro nástroje: Výběr, Transformace, Filtry, Liquify, Text, PSD a Časosběr -->
+    <string name="tool_select">Výběr</string>
+    <string name="tool_transform">Transformace</string>
+    <string name="tool_filters">Úpravy a filtry</string>
+    <string name="tool_liquify">Zkapalnění (Liquify)</string>
+    <string name="tool_text">Přidat text</string>
+    <string name="apply">Použít</string>
+
+    <string name="select_lasso">Laso</string>
+    <string name="select_rect">Obdélník</string>
+    <string name="select_ellipse">Elipsa</string>
+    <string name="select_wand">Kouzelná hůlka</string>
+    <string name="select_invert">Invertovat</string>
+    <string name="select_fill">Vyplnit</string>
+    <string name="select_clear">Zrušit výběr</string>
+    <string name="status_selection_active">Výběr aktivní</string>
+    <string name="status_selection_cleared">Výběr zrušen</string>
+    <string name="status_selection_filled">Výběr vyplněn</string>
+    <string name="status_selection_inverted">Výběr invertován</string>
+
+    <string name="transform_uniform">Poměrně</string>
+    <string name="transform_free">Volně</string>
+    <string name="transform_distort">Deformace</string>
+    <string name="transform_rotate_90">Otočit o 90°</string>
+    <string name="transform_reset">Reset</string>
+    <string name="status_transform_applied">Transformace použita</string>
+
+    <string name="filters_title">Úpravy a filtry</string>
+    <string name="filter_tab_hsb">HSB</string>
+    <string name="filter_tab_blur">Rozostření / Ostrost</string>
+    <string name="filter_tab_curves">Křivky</string>
+    <string name="filter_tab_liquify">Zkapalnění</string>
+    <string name="status_filter_applied">Úprava použita</string>
+    <string name="status_liquify_applied">Zkapalnění použito</string>
+
+    <string name="text_tool_title">Vložit text</string>
+    <string name="text_placeholder">Napiš text…</string>
+    <string name="status_text_added">Textová vrstva přidána</string>
+    <string name="status_text_tap_hint">Klepni na plátno pro vložení textu</string>
+
+    <string name="import_psd">Import PSD</string>
+    <string name="importing_psd">Importuji PSD…</string>
+    <string name="psd_import_success">PSD importováno: %1$s</string>
+    <string name="psd_import_failed">Soubor PSD se nepodařilo načíst</string>
+    <string name="export_psd_hint">Uloží všechny vrstvy a režimy prolnutí jako Adobe Photoshop .psd</string>
+    <string name="export_psd_button">Uložit soubor .psd</string>
+
+    <string name="timelapse_section">Časosběrné video (Timelapse)</string>
+    <string name="timelapse_enabled">Nahrávat časosběr</string>
+    <string name="timelapse_enabled_hint">Automaticky uloží snímek po každé úpravě</string>
+    <string name="timelapse_frames_count">Nahraných snímků: %1$d</string>
+    <string name="timelapse_export_mp4">Exportovat časosběr (MP4)</string>
+    <string name="timelapse_exporting">Kóduji MP4… %1$d %%</string>
+    <string name="timelapse_export_success">Časosběr uložen do %1$s</string>
+    <string name="timelapse_export_failed">Export časosběru se nezdařil</string>
+    <string name="timelapse_no_frames">Zatím nejsou nahrané žádné snímky</string>
+    <string name="timelapse_clear">Smazat záznam</string>
+    <string name="status_timelapse_cleared">Záznam časosběru smazán</string>
+</resources>

@@ -1,0 +1,4 @@
+"CFBundleDisplayName" = "Jottix pro Milana";
+"CFBundleName" = "Jottix pro Milana";
+"NSPhotoLibraryAddUsageDescription" = "Jottix pro Milana potřebuje oprávnění pro ukládání obrázků a časosběrných videí do knihovny Fotky.";
+"NSPhotoLibraryUsageDescription" = "Jottix pro Milana potřebuje přístup k Fotkám pro import obrázků do vrstev a referenčního okna.";

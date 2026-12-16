@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle grounded shadow under the Jottix mark (inside 66dp safe zone 21..87) -->
+    <path
+        android:fillColor="#2E06080E"
+        android:pathData="M55.5,28.5 C55.5,26.8 57.0,25.5 59.0,25.5 L74.0,25.5 C76.7,25.5 78.7,27.8 78.4,30.6 L75.7,59.0 C74.3,73.8 64.5,83.5 50.7,83.5 C40.1,83.5 32.3,77.2 30.3,68.2 C29.8,65.8 31.7,64.0 33.9,64.8 C38.3,66.4 42.0,70.6 48.9,70.8 C57.1,71.0 62.3,65.6 63.3,56.4 L65.1,36.5 L59.0,36.5 C57.0,36.5 55.5,35.2 55.5,33.5 Z" />
+
+    <!-- Iconic flowing calligraphic "J" / precision stylus stroke -->
+    <path android:pathData="M54.0,26.5 C54.0,24.8 55.5,23.5 57.5,23.5 L72.5,23.5 C75.2,23.5 77.2,25.8 76.9,28.6 L74.2,57.0 C72.8,71.8 63.0,81.5 49.2,81.5 C38.6,81.5 30.8,75.2 28.8,66.2 C28.3,63.8 30.2,62.0 32.4,62.8 C36.8,64.4 40.5,68.6 47.4,68.8 C55.6,69.0 60.8,63.6 61.8,54.4 L63.6,34.5 L57.5,34.5 C55.5,34.5 54.0,33.2 54.0,31.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="30"
+                android:endY="80"
+                android:startX="76"
+                android:startY="24"
+                android:type="linear">
+                <item
+                    android:color="#FF5B9BFF"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF9B7BFF"
+                    android:offset="0.52" />
+                <item
+                    android:color="#FFFF7B9C"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp white specular stylus nib highlight along the upper-right bevel -->
+    <path android:pathData="M71.6,26.6 C73.2,26.6 74.2,27.7 74.0,29.3 L72.0,51.2 C71.9,52.4 70.3,52.7 69.8,51.6 L69.0,49.4 L70.7,29.5 C70.8,28.0 70.9,26.6 71.6,26.6 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="70"
+                android:endY="52"
+                android:startX="73"
+                android:startY="26"
+                android:type="linear">
+                <item
+                    android:color="#D9FFFFFF"
+                    android:offset="0.0" />
+                <item
+                    android:color="#1AFFFFFF"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle inner specular rim on the lower calligraphic sweep -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M65.8,66.2 C62.0,73.2 55.6,77.2 48.0,77.2 C42.2,77.2 37.4,74.8 34.4,70.8"
+        android:strokeWidth="1.6"
+        android:strokeColor="#40FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Luminous chromatic ink droplet poised above the J tip -->
+    <path android:pathData="M34.5,38.5 C34.5,38.5 41.8,46.2 41.8,50.8 C41.8,54.8 38.5,58.0 34.5,58.0 C30.5,58.0 27.2,54.8 27.2,50.8 C27.2,46.2 34.5,38.5 34.5,38.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="39"
+                android:endY="58"
+                android:startX="31"
+                android:startY="39"
+                android:type="linear">
+                <item
+                    android:color="#FF64A2FF"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFB388FF"
+                    android:offset="0.48" />
+                <item
+                    android:color="#FFFF7B9C"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Crisp white specular glint on the ink droplet -->
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M32.4,47.2 C33.5,47.2 34.2,48.1 34.0,49.4 C33.8,50.7 32.9,51.6 31.8,51.6 C30.8,51.6 30.2,50.6 30.4,49.3 C30.6,48.0 31.4,47.2 32.4,47.2 Z" />
+</vector>
