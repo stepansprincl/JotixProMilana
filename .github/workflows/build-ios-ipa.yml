@@ -17,10 +17,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: build-ios-ipa
+  cancel-in-progress: true
+
 jobs:
   build-ipa:
     name: Build iOS / iPadOS IPA
-    runs-on: macos-15
+    runs-on: macos-14
 
     steps:
       - name: Checkout repository
