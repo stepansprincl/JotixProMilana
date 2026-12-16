@@ -505,6 +505,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "";
 				ENABLE_PREVIEWS = YES;
+				ENABLE_DEBUG_DYLIB = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = JottixProMilana/App/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -528,6 +529,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "";
 				ENABLE_PREVIEWS = YES;
+				ENABLE_DEBUG_DYLIB = NO;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = JottixProMilana/App/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -596,7 +598,6 @@
 			defaultConfigurationName = Release;
 		};
 		CD12A4AEF3E4A80B610D6143 /* Build configuration list for PBXNativeTarget "JottixProMilanaTests" */ = {
-			isa = XCBuildConfiguration;
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				CFCC239725E7EF66D4F3066B /* Debug */,

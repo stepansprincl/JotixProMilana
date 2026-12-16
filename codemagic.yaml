@@ -8,6 +8,11 @@ workflows:
     scripts:
       - name: Show Xcode version
         script: xcodebuild -version
+      - name: Ensure Metal Toolchain
+        script: |
+          if ! xcrun -sdk iphoneos metal --version >/dev/null 2>&1; then
+            xcodebuild -downloadComponent MetalToolchain
+          fi
       - name: Run unit tests (JottixDomainTests)
         script: |
           SIM_UDID=$(xcrun simctl list devices available -j | python3 -c '
@@ -31,6 +36,7 @@ workflows:
             -scheme JottixProMilana \
             -destination "id=$SIM_UDID" \
             CODE_SIGNING_ALLOWED=NO \
+            ENABLE_DEBUG_DYLIB=NO \
             test
       - name: Build Release app for iOS / iPadOS
         script: |
@@ -44,6 +50,7 @@ workflows:
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
             DEVELOPMENT_TEAM="" \
+            ENABLE_DEBUG_DYLIB=NO \
             build
       - name: Package JottixProMilana.ipa
         script: |

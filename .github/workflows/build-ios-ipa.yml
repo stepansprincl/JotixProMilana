@@ -33,6 +33,12 @@ jobs:
       - name: Show Xcode version
         run: xcodebuild -version
 
+      - name: Ensure Metal Toolchain
+        run: |
+          if ! xcrun -sdk iphoneos metal --version >/dev/null 2>&1; then
+            xcodebuild -downloadComponent MetalToolchain
+          fi
+
       - name: Run unit tests (JottixDomainTests)
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.run_tests }}
         run: |
@@ -57,6 +63,7 @@ jobs:
             -scheme JottixProMilana \
             -destination "id=$SIM_UDID" \
             CODE_SIGNING_ALLOWED=NO \
+            ENABLE_DEBUG_DYLIB=NO \
             test
 
       - name: Build Release app for iOS / iPadOS
@@ -71,6 +78,7 @@ jobs:
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
             DEVELOPMENT_TEAM="" \
+            ENABLE_DEBUG_DYLIB=NO \
             build
 
       - name: Package JottixProMilana.ipa
