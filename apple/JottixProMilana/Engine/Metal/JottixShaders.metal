@@ -351,23 +351,25 @@ struct FullscreenOut {
     float2 uv;
 };
 
+constant float2 kFullscreenPositions[4] = {
+    float2(-1.0,  1.0),
+    float2( 1.0,  1.0),
+    float2(-1.0, -1.0),
+    float2( 1.0, -1.0)
+};
+
+constant float2 kFullscreenUvs[4] = {
+    float2(0.0, 0.0),
+    float2(1.0, 0.0),
+    float2(0.0, 1.0),
+    float2(1.0, 1.0)
+};
+
 vertex FullscreenOut fullscreenVertex(uint vertexId [[vertex_id]]) {
     // Triangle strip: TL, TR, BL, BR
-    constant float2 positions[4] = {
-        float2(-1.0,  1.0),
-        float2( 1.0,  1.0),
-        float2(-1.0, -1.0),
-        float2( 1.0, -1.0)
-    };
-    constant float2 uvs[4] = {
-        float2(0.0, 0.0),
-        float2(1.0, 0.0),
-        float2(0.0, 1.0),
-        float2(1.0, 1.0)
-    };
     FullscreenOut out;
-    out.position = float4(positions[vertexId], 0.0, 1.0);
-    out.uv = uvs[vertexId];
+    out.position = float4(kFullscreenPositions[vertexId], 0.0, 1.0);
+    out.uv = kFullscreenUvs[vertexId];
     return out;
 }
 
@@ -582,13 +584,7 @@ vertex CanvasDisplayOut canvasDisplayVertex(
     uint vertexId [[vertex_id]],
     constant CanvasDisplayUniforms& u [[buffer(0)]]
 ) {
-    constant float2 uvs[4] = {
-        float2(0.0, 0.0),
-        float2(1.0, 0.0),
-        float2(0.0, 1.0),
-        float2(1.0, 1.0)
-    };
-    float2 uv = uvs[vertexId];
+    float2 uv = kFullscreenUvs[vertexId];
     float2 canvasPos = uv * u.canvasSize;
     CanvasDisplayOut out;
     out.position = u.mvpMatrix * float4(canvasPos, 0.0, 1.0);
