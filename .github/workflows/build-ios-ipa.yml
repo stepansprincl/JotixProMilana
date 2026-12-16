@@ -8,11 +8,11 @@ on:
         type: boolean
         default: true
   push:
+    branches:
+      - main
     paths:
       - "apple/**"
       - ".github/workflows/build-ios-ipa.yml"
-    tags:
-      - "v*"
 
 permissions:
   contents: write
